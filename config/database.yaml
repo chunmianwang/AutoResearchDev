@@ -1,0 +1,48 @@
+# Database Configuration
+# 多数据库连接配置
+
+# PostgreSQL / MySQL 配置
+sql_database:
+  enabled: true
+  type: "sqlite"  # sqlite, postgresql, mysql
+  host: "localhost"
+  port: 5432
+  database: "autoresearchdev.db"
+  username: ""
+  password: ""
+  # 连接池配置
+  pool_size: 5
+  max_overflow: 10
+
+# MongoDB 配置
+mongodb:
+  enabled: false  # 暂不使用
+  host: "localhost"
+  port: 27017
+  database: "auto_research"
+  username: ""
+  password: ""
+  auth_source: "admin"
+
+# Elasticsearch 配置
+elasticsearch:
+  enabled: false  # 暂不使用
+  hosts:
+    - "http://localhost:9200"
+  index_prefix: "ard_"
+  username: ""
+  password: ""
+
+# 各数据库用途说明
+usage:
+  postgres:
+    - "元数据存储"
+    - "表结构描述"
+    - "用户需求"
+    - "统计汇总表"
+  mongodb:
+    - "非结构化原始数据"
+    - "分析结果JSON"
+  elasticsearch:
+    - "全文索引"
+    - "搜索功能"

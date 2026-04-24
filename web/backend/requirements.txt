@@ -1,0 +1,15 @@
+# FastAPI backend for AutoResearchDev
+
+# Web Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# CORS
+python-multipart>=0.0.6
+
+# Utilities
+pydantic>=2.5.0
+pyyaml>=6.0.0

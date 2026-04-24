@@ -1,0 +1,50 @@
+# AutoResearchDev Project Configuration
+# 全局项目配置
+
+project:
+  name: "AutoResearchDev"
+  version: "1.0.0"
+  description: "自我迭代的研究开发系统"
+
+  # 项目研究范围和目标
+  scope:
+    research_area: "网络安全监管系统研究"  # 可修改为你的研究领域
+    goal: "开发一套网络行为监管系统"        # 项目目标描述
+    keywords:
+      - "网络行为"
+      - "监管"
+      - "数据分析"
+
+# 研究配置
+research:
+  # 项目编号规则
+  id_prefix: "P"
+  id_padding: 3  # P001, P002...
+
+  # 研究目录结构
+  structure:
+    src: "src"
+    output: "output"
+    analysis: "analysis"
+    report: "report.md"
+
+# 数据配置
+data:
+  # 原始数据目录
+  raw_dir: "data/raw"
+  # 预处理后数据目录
+  processed_dir: "data/processed"
+  # 元数据目录
+  metadata_dir: "data/metadata"
+  # 用户需求目录
+  requirements_dir: "data/user_requirements"
+
+  # 元数据文件
+  catalog_file: "data/metadata/catalog.yaml"
+  tables_dir: "data/metadata/tables"
+
+# 日志配置
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/app.log"
